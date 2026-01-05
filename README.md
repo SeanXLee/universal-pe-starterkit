@@ -11,10 +11,10 @@ Based on Altium Designer
 Refer to [DSPLibrary](https://github.com/BigdogManLuo/DSPLibrary) for the code and function libraries used during the contest.  
 比赛中所使用的控制程序与封装函数库，请参阅：[DSPLibrary](https://github.com/BigdogManLuo/DSPLibrary)
 
-## Video Demo 2021电赛B题参赛作品介绍视频  
+## Video Demo  2021电赛B题参赛作品介绍视频  
 https://www.bilibili.com/video/BV1Ya411k7qG
 
-## Features  
+## Features  特性
 - **Modular design** 模块化结构  
   Independent control, sensing, and power stages  
   独立控制、传感、功率单元  
@@ -28,8 +28,7 @@ https://www.bilibili.com/video/BV1Ya411k7qG
   针对低功耗、隔离、高带宽等不同需求提供不同模块  
 
 
-
-## Module Overview
+## Module Overview  模块分类规则
 
 | Module | Description 描述 |
 |--------|------------------|
@@ -38,7 +37,9 @@ https://www.bilibili.com/video/BV1Ya411k7qG
 | `3.x`  | MSP430-based core board and regulators <br> MSP430 主控与扩展板 |
 | `4.x`  | Auxiliary power modules: non-isolated, isolated, rectified <br> 各类辅助电源：非隔离、隔离、整流型 |
 | `5.x`  | Current and voltage sensors (Hall-based or HF transformer) <br> 电流电压传感器模块（霍尔/高频CT） |
-## Project File Structure
+
+
+## Project File Structure  文件结构
 <pre>
 .
 ├── 1.0 - SYNC_BUCK_Si8233_2023.4.21
@@ -61,14 +62,10 @@ https://www.bilibili.com/video/BV1Ya411k7qG
 └── Electronic Design Contest Group 1.DsnWrk  ← Altium Project Workspace
 </pre>
 
-
-## Pin-out Defination 
+## Pin-out Defination  引脚定义
 ![image](https://github.com/user-attachments/assets/fcaa4d5d-cc29-4079-bfd1-a378104c0f87)
 
-
-
-## Disclaimer
-
+## Disclaimer  免责声明
 This hardware is provided **as-is** for educational and experimental use only. The author assumes no responsibility for any injury, damage, or loss resulting from its use.
 
 本项目仅供教学与实验用途。因使用本套件所引发的任何形式的人身伤害、设备损坏或其他损失，原作者概不承担责任。
@@ -90,7 +87,7 @@ See [`LICENSE`](./LICENSE) for full details.
 
 
 
-## Acknowledgments
+## Acknowledgments  致谢
 
 Originally developed for the **National Electronic Design Contest 2021**.  
 最初由参赛团队为 **2021 全国电子设计竞赛** 构建。
