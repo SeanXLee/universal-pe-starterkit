@@ -97,3 +97,6 @@ and [**Xin Mingyuan**](https://github.com/Chen-JIANG-HHH), whose unwavering soft
 在此，谨向我的队友 [**濮川苘**](https://github.com/BigdogManLuo) 和 [**辛明远**](https://github.com/Chen-JIANG-HHH) 致以诚挚的感谢。
 
 ### ***Here’s to the alliance that saw us through it all.***
+
+![IMG_20211218_144316](https://github.com/user-attachments/assets/2a5c4f16-6730-431e-9cf4-bd7b7fa04799)
+
