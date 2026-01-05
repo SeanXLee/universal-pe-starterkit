@@ -99,4 +99,5 @@ and [**Xin Mingyuan**](https://github.com/Chen-JIANG-HHH), whose unwavering soft
 ### ***Here’s to the alliance that saw us through it all.***
 
 ![IMG_20211218_144316](https://github.com/user-attachments/assets/2a5c4f16-6730-431e-9cf4-bd7b7fa04799)
+![IMG_20211019_203914](https://github.com/user-attachments/assets/cb4b96e9-3486-4382-8861-324f15f74382)
 
