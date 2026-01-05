@@ -11,7 +11,8 @@ Based on Altium Designer
 Refer to [DSPLibrary](https://github.com/BigdogManLuo/DSPLibrary) for the code and function libraries used during the contest.  
 比赛中所使用的控制程序与封装函数库，请参阅：[DSPLibrary](https://github.com/BigdogManLuo/DSPLibrary)
 
-
+## Video Demo 2021电赛B题参赛作品介绍视频  
+https://www.bilibili.com/video/BV1Ya411k7qG
 
 ## Features  
 - **Modular design** 模块化结构  
